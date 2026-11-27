@@ -1,0 +1,41 @@
+# Vivado generated files
+*.cache/
+*.gen/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.tmp/
+.Xil/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.str
+*.backup
+
+# Simulation files
+*.wdb
+*.vcd
+
+# Generated hardware files
+*.bit
+*.dcp
+
+# Vitis generated files
+.metadata/
+Debug/
+Release/
+*.elf
+*.o
+*.a
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Recreated Vivado project
+build/
+
+# Recreated Vivado project
+build/
