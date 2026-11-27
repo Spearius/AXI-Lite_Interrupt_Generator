@@ -67,16 +67,7 @@ Below is the synthesis utilization report showing what this design uses in the F
 
 ![Synthesis utilization](images/Synthesis_Utilization_Report.png)
 
-Below is the timing design summary which can tell us whether the FPGA circuit operates reliably at the 50MHz clock frequency:  
-
-| Timing metric | Slack |
-|---|---:|
-| WNS | 14.518 ns |
-| WHS | 0.007 ns |
-| WPWS | 9.020 ns |
-| TNS / THS / TPWS | 0.000 ns each |
-
-All values show as positive and without and failing endpoints.
+Below is the timing design summary which can tell us whether the FPGA circuit operates reliably at the 50MHz clock frequency. All values show as positive and without and failing endpoints:
 
 ![Implementation timing](images/Implementation_Timing_Report.png)
 
