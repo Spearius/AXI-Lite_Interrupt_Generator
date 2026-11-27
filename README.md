@@ -85,7 +85,7 @@ The ISR incremented the count and cleared the interrupt after each request. The 
 
 ### Interrupt disable and counter reset  
 
-![Interrupt disable and clear](images/Vitis_Interrupt_Disable_and_Clear.png)
+![Interrupt disable and clear](images/Vitis_Interrupt_Disable_and_Clear.png)  
 Disabled interrupt requests did not produce an ISR message. The manual clear command was issued, and the software counter was subsequently reset to zero.  
 
 ### Menu recall
