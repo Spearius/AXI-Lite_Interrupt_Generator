@@ -90,7 +90,7 @@ Disabled interrupt requests did not produce an ISR message. The manual clear com
 
 ### Menu recall
 
-![Menu recall](images/Vitis_Menu_Recall.png)
+![Menu recall](images/Vitis_Menu_Recall.png)  
 The `h` command redisplayed the menu and the application continued waiting for keyboard input.  
 
 The recorded tests demonstrate standalone edge detection, basic AXI transactions, hardware-to-software interrupt delivery, automatic clearing, and all seven interactive menu commands. Software reset is implemented and reads as zero, but its reset action was not independently demonstrated in the recorded tests. Manual clearing was exercised with no pending interrupt. These tests are not exhaustive AXI protocol verification.  
